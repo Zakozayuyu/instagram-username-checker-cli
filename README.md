@@ -1,5 +1,7 @@
 # Instagram Username Checker CLI
 
+Hosted version: [igusernamechecker.com](https://igusernamechecker.com/)
+
 Check the spelling of an Instagram handle on your computer, or request a public-profile lookup from [Username Check](https://igusernamechecker.com/). This independent client uses Node.js 22 or later and has no package dependencies.
 
 ## Try it offline
